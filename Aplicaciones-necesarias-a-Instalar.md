@@ -45,3 +45,9 @@ XCode - Sólo para usuarios de OSX
 [Todo Tree Todo Highlight](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
 
 [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
+
+## Video para instalar Node, Angular y Ionica
+
+[Video instalación Angular y Ionic](https://youtu.be/PMGeXh_D7wQ)
+
+NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si quiere compartir datos de uso, seleccionamos no, o sea escribimos N y enter, esto finalizaría la instalación de angular. Ionic solo copiamos la linea de instalación que se ve en el video y la pegamos, con un enter ya aceptamos y listo, están las dos instalaciones. 
