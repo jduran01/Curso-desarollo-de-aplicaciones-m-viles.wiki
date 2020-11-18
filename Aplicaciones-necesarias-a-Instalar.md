@@ -9,7 +9,7 @@ Hola bienvenidos a nuestro repositorio personal, donde podremos encontrar todo l
 
 [Visual Studio Code](https://code.visualstudio.com/)
 
-[Postman](Postman)
+[Postman](https://www.postman.com/downloads/)
 
 [MongoCompass](https://www.mongodb.com/try/download/compass)
 
