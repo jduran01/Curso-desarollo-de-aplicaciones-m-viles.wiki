@@ -7,3 +7,8 @@ Hola bienvenidos a nuestro repositorio personal, donde podremos encontrar todo l
 [Postman](Postman)
 
 [MongoCompass](https://www.mongodb.com/try/download/compass)
+
+[Git](https://git-scm.com/)
+
+git config --global user.name "Tu nombre"
+git config --global user.email "Tu correo"
