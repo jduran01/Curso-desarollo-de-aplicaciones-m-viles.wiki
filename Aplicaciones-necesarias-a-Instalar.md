@@ -1,4 +1,4 @@
-Hola bienvenidos a nuestro repositorio personal, donde podremos encontrar todo lo que corresponde a las instalaciones necesarias a utilizar a lo largo del presente curso. 
+``Hola bienvenidos a nuestro repositorio personal, donde podremos encontrar todo lo que corresponde a las instalaciones necesarias a utilizar a lo largo del presente curso. 
 
 [Google Chrome](https://www.google.com/chrome/)
 
@@ -10,5 +10,5 @@ Hola bienvenidos a nuestro repositorio personal, donde podremos encontrar todo l
 
 [Git](https://git-scm.com/)
 
-git config --global user.name "Tu nombre"
-git config --global user.email "Tu correo"
+* git config --global user.name "Tu nombre"
+* git config --global user.email "Tu correo"
