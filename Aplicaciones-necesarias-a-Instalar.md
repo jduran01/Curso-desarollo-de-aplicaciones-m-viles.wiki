@@ -35,3 +35,9 @@ XCode - Sólo para usuarios de OSX
 [ionic Snippets](https://marketplace.visualstudio.com/items?itemName=fivethree.vscode-ionic-snippets)
 
 [Typescript importer](https://marketplace.visualstudio.com/items?itemName=pmneo.tsimporter)
+
+[Paste Json as Code](https://marketplace.visualstudio.com/items?itemName=quicktype.quicktype)
+
+[Todo Tree Todo Highlight](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree)
+
+[Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
