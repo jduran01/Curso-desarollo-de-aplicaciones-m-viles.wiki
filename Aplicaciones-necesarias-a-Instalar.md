@@ -20,6 +20,10 @@ Hola bienvenidos a nuestro repositorio personal, donde podremos encontrar todo l
 
 [Node](https://nodejs.org/es/)
 
+[Node para Windows 7](https://www.centennialsoftwaresolutions.com/post/install-node-js-on-windows-7)
+
+Para la versión de Node windows 7, en el link anterior solo mirar el paso 2 y descargar el ejecutable. 
+
 [Android Studio ](https://developer.android.com/studio/?gclid=Cj0KCQjwhb36BRCfARIsAKcXh6GRXJN_hJrabNpOE94384hWx1uh4qPgqVQBiZJMkDEcNUgTQf3UwZoaAr-ZEALw_wcB&gclsrc=aw.ds)
 
 XCode - Sólo para usuarios de OSX
