@@ -1,4 +1,9 @@
-``Hola bienvenidos a nuestro repositorio personal, donde podremos encontrar todo lo que corresponde a las instalaciones necesarias a utilizar a lo largo del presente curso. 
+Hola bienvenidos a nuestro repositorio personal, donde podremos encontrar todo lo que corresponde a las instalaciones necesarias a utilizar a lo largo del presente curso. 
+
+
+# Instalaciones recomendadas - Curso de ionic
+
+## Instalaciones Necesarias
 
 [Google Chrome](https://www.google.com/chrome/)
 
@@ -14,3 +19,19 @@
 * git config --global user.email "Tu correo"
 
 [Node](https://nodejs.org/es/)
+
+[Android Studio ](https://developer.android.com/studio/?gclid=Cj0KCQjwhb36BRCfARIsAKcXh6GRXJN_hJrabNpOE94384hWx1uh4qPgqVQBiZJMkDEcNUgTQf3UwZoaAr-ZEALw_wcB&gclsrc=aw.ds)
+
+XCode - Sólo para usuarios de OSX
+
+[Angular CLI](https://cli.angular.io/)
+
+[Ionic](https://ionicframework.com/)
+
+## Extensiones de VS Code
+
+[Activitus Bar](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.activitusbar)
+
+[ionic Snippets](https://marketplace.visualstudio.com/items?itemName=fivethree.vscode-ionic-snippets)
+
+[Typescript importer](https://marketplace.visualstudio.com/items?itemName=pmneo.tsimporter)
