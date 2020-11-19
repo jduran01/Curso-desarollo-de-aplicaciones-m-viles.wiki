@@ -51,3 +51,9 @@ XCode - Sólo para usuarios de OSX
 [Video instalación Angular y Ionic](https://youtu.be/PMGeXh_D7wQ)
 
 NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si quiere compartir datos de uso, seleccionamos no, o sea escribimos N y enter, esto finalizaría la instalación de angular. Ionic solo copiamos la linea de instalación que se ve en el video y la pegamos, con un enter ya aceptamos y listo, están las dos instalaciones. 
+
+## Lista de asistencia 
+
+[Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
+
+Por favor diligenciar la asistencia todas las sesiones de clase, antes de finalizar las sesiones. 
