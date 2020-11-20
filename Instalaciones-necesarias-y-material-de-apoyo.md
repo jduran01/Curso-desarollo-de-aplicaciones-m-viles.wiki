@@ -32,6 +32,8 @@ XCode - Sólo para usuarios de OSX
 
 [Ionic](https://ionicframework.com/)
 
+[Bootstrap](https://getbootstrap.com/docs/4.5/getting-started/introduction/)
+
 ## Extensiones de VS Code
 
 [Activitus Bar](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.activitusbar)
