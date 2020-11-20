@@ -65,6 +65,10 @@ NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si 
 
 [Crear primera aplicación en IONIC](https://youtu.be/4c_9Wf0UOlo)
 
+## Videos sesión 3
+
+[Ionic Lab ](https://youtu.be/9xduLUHuT3U)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
