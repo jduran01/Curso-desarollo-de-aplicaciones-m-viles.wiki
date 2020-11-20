@@ -69,6 +69,8 @@ NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si 
 
 [Ionic Lab ](https://youtu.be/9xduLUHuT3U)
 
+[Respaldos en Github](https://youtu.be/OyjdZHCMePU)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
