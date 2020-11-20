@@ -71,6 +71,14 @@ NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si 
 
 [Respaldos en Github](https://youtu.be/OyjdZHCMePU)
 
+[Creación del proyecto angular](https://youtu.be/aT0EUdJfkXg)
+
+[Componentes en Angular](https://youtu.be/Ek6wUOpC490)
+
+[Implementando las rutas ](https://youtu.be/1fwSudZB7rE)
+
+[Routerlink y menu component](https://youtu.be/bLIQUeN9zsw) : Señores cordial saludo, por favor ver este video para realizar su actividad de trabajo independiente, que es crear el router link y el componente de menu. 
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
