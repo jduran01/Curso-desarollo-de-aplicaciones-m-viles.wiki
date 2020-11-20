@@ -48,6 +48,9 @@ XCode - Sólo para usuarios de OSX
 
 [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
 
+[IntelliSense](https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion#:~:text=A%20Visual%20Studio%20Code%20extension,referenced%20through%20the%20link%20element.)
+
+[Monokai pro](https://marketplace.visualstudio.com/items?itemName=monokai.theme-monokai-pro-vscode#:~:text=Monokai%20Pro%20for%20Visual%20Studio%20Code&text=Monokai%20Pro%20is%20a%20color,%2C%20non%2Ddistractive%20user%20interface.)
 ## Video para instalar Node, Angular y Ionica
 
 [Video instalación Angular y Ionic](https://youtu.be/PMGeXh_D7wQ)
