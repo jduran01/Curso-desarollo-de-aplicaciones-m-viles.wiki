@@ -70,3 +70,9 @@ NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
 
 Por favor diligenciar la asistencia todas las sesiones de clase, antes de finalizar las sesiones. 
+
+## Glosario
+
+A continuación, van a encontrar algunos elementos necesarios para saber que función cumplen. 
+
+**Ngfor o *Ngfor:** Nos permite repetir una n cantidad de veces un bloque de html en angular
