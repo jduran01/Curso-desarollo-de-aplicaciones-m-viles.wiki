@@ -34,6 +34,8 @@ XCode - Sólo para usuarios de OSX
 
 [Bootstrap](https://getbootstrap.com/docs/4.5/getting-started/introduction/)
 
+[Servicio Json](https://jsonplaceholder.typicode.com/users)
+
 ## Extensiones de VS Code
 
 [Activitus Bar](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.activitusbar)
