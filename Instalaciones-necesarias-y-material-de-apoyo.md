@@ -79,6 +79,14 @@ NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si 
 
 [Implementando las rutas ](https://youtu.be/1fwSudZB7rE)
 
+Video sesión # 4
+
+[Creación de Módulo de páginas](https://youtu.be/yySwm-e36EI)
+
+[PostsComponent](https://youtu.be/j503yn31Yyk)
+
+[Agregar contenido a los posts](https://youtu.be/5AGq1lmw888)
+
 [Routerlink y menu component](https://youtu.be/bLIQUeN9zsw) : Señores cordial saludo, por favor ver este video para realizar su actividad de trabajo independiente, que es crear el router link y el componente de menu. 
 
 ## Lista de asistencia 
