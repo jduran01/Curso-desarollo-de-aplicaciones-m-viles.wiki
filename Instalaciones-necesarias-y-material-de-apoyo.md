@@ -89,7 +89,15 @@ NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si 
 
 [Routerlink y menu component](https://youtu.be/bLIQUeN9zsw) : Señores cordial saludo, por favor ver este video para realizar su actividad de trabajo independiente, que es crear el router link y el componente de menu. 
 
-Video sesión 5 tarea: 
+## Videos sesión 5 
+
+[Crear aplicación en IONIC](https://youtu.be/uuXe6UYIPsU)
+
+[Cambiando el inicio de la aplicación](https://youtu.be/9BrCaM14H_Y)
+
+[Crear el botón para regresar.](https://youtu.be/SiJjNWqF1Vs)
+
+## Video sesión 5 tarea: 
 
 [Header personalizado](https://youtu.be/z9aLmtsPFR0)
 
