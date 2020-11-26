@@ -89,6 +89,12 @@ NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si 
 
 [Routerlink y menu component](https://youtu.be/bLIQUeN9zsw) : Señores cordial saludo, por favor ver este video para realizar su actividad de trabajo independiente, que es crear el router link y el componente de menu. 
 
+Video sesión 5 tarea: 
+
+[Header personalizado](https://youtu.be/z9aLmtsPFR0)
+
+[Header personalizado II y capitalización](https://youtu.be/hSewRs6Ddjs)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
