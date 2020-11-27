@@ -105,6 +105,16 @@ NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si 
 
 [Header personalizado II y capitalización](https://youtu.be/hSewRs6Ddjs)
 
+## Video sesión 6 
+
+[Ion List](https://youtu.be/tEcWrC5ZUDo)
+
+[Ion Action Sheet 2 ](https://youtu.be/l5_DnqqfeBY)
+
+[Ion Alert](https://youtu.be/5kXTJXiQ8Pg)
+
+[Ion Alert 2](https://youtu.be/1y9hJXJIXdE)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
