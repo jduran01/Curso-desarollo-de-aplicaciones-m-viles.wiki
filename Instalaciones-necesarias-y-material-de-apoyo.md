@@ -107,7 +107,7 @@ NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si 
 
 ## Video sesión 6 
 
-[Ion List](https://youtu.be/tEcWrC5ZUDo)
+[Ion LIst ](https://youtu.be/mmzu_oUFVdE)
 
 [Ion Action Sheet 2 ](https://youtu.be/l5_DnqqfeBY)
 
