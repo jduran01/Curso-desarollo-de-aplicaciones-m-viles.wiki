@@ -115,6 +115,18 @@ NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si 
 
 [Ion Alert 2](https://youtu.be/1y9hJXJIXdE)
 
+## Componentes de trabajo independiente; 
+
+A continuación están algunos de los videos que trabajaremos de manera independiente para reforzar lo que hemos venido aprendiendo. 
+
+1. [Ion avatar ](https://youtu.be/AlP2HcxzbtM)
+
+2. [Ion chip con avatar ](https://youtu.be/rIEnNw8hklM)
+
+3. [Ion avatar ](https://youtu.be/GJgoykr8X0I)
+
+4. [Ion Date Time ](https://www.youtube.com/watch?v=TxCZKl9XY8w&feature=youtu.be) 
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
