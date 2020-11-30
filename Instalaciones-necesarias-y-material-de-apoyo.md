@@ -121,6 +121,14 @@ NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si 
 
 [Ion Alert 2](https://youtu.be/1y9hJXJIXdE)
 
+## Video sesión 7
+
+[Ion Card](https://youtu.be/P7vDt5kO5iI) 
+
+[Ion Fab ](https://youtu.be/HH2nxKSwCiA)
+
+[Cambiando el color a los logos del Ion Fab](https://youtu.be/_ZJ0CI-UZBc)
+
 ## Componentes de trabajo independiente; 
 
 A continuación están algunos de los videos que trabajaremos de manera independiente para reforzar lo que hemos venido aprendiendo. 
@@ -133,9 +141,7 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 4. [Ion Date Time ](https://www.youtube.com/watch?v=TxCZKl9XY8w&feature=youtu.be) 
 
-## Video sesión 7
 
-[Ion Card](https://youtu.be/P7vDt5kO5iI) 
 
 ## Lista de asistencia 
 
