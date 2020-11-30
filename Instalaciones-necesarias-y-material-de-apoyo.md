@@ -133,6 +133,10 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 4. [Ion Date Time ](https://www.youtube.com/watch?v=TxCZKl9XY8w&feature=youtu.be) 
 
+## Video sesión 7
+
+[Ion Card](https://youtu.be/P7vDt5kO5iI) 
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
