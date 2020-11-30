@@ -40,6 +40,8 @@ XCode - Sólo para usuarios de OSX
 
 [Color Youtube](https://gist.github.com/jduran01/773d4e6394c21bf59be1e8a86a4991a8)
 
+[Colorzilla](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp?hl=es-419)
+
 ## Extensiones de VS Code
 
 [Activitus Bar](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.activitusbar)
