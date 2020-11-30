@@ -38,6 +38,8 @@ XCode - Sólo para usuarios de OSX
 
 [Color generator](https://ionicframework.com/docs/theming/color-generator/)
 
+[Color facebook](https://gist.github.com/jduran01/773d4e6394c21bf59be1e8a86a4991a8)
+
 ## Extensiones de VS Code
 
 [Activitus Bar](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.activitusbar)
