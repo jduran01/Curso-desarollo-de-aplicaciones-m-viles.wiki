@@ -36,6 +36,8 @@ XCode - Sólo para usuarios de OSX
 
 [Servicio Json](https://jsonplaceholder.typicode.com/users)
 
+[Color generator](https://ionicframework.com/docs/theming/color-generator/)
+
 ## Extensiones de VS Code
 
 [Activitus Bar](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.activitusbar)
