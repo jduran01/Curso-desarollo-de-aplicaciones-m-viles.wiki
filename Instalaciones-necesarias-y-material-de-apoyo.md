@@ -152,7 +152,7 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 ## Video sesión 8 
 
-[Ion List con JSON data](https://youtu.be/s6oJ7UP7zDM)
+[Ion List con JSON data](https://www.youtube.com/watch?v=NHCJaSv7lDg&feature=youtu.be)
 
 ## Lista de asistencia 
 
