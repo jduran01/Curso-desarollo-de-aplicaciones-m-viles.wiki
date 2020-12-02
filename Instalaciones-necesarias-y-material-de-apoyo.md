@@ -42,6 +42,9 @@ XCode - Sólo para usuarios de OSX
 
 [Colorzilla](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp?hl=es-419)
 
+[Json listas](https://jsonplaceholder.typicode.com/users)
+
+
 ## Extensiones de VS Code
 
 [Activitus Bar](https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.activitusbar)
