@@ -154,6 +154,8 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 [Ion List con JSON data](https://www.youtube.com/watch?v=NHCJaSv7lDg&feature=youtu.be)
 
+[Ion list con Ion Sliding](https://www.youtube.com/watch?v=Bp6z6qXC1G4)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
