@@ -136,6 +136,8 @@ Para trabajo independiente por favor realizar el ion grid,
 
 [Ion Grid](https://youtu.be/_vd3wfnglNE)
 
+
+
 ## Componentes de trabajo independiente; 
 
 A continuación están algunos de los videos que trabajaremos de manera independiente para reforzar lo que hemos venido aprendiendo. 
@@ -148,7 +150,9 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 4. [Ion Date Time ](https://www.youtube.com/watch?v=TxCZKl9XY8w&feature=youtu.be) 
 
+## Video sesión 8 
 
+[Ion List con JSON data](https://youtu.be/s6oJ7UP7zDM)
 
 ## Lista de asistencia 
 
