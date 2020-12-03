@@ -130,7 +130,7 @@ NOTA: Recuerde por favor que cuando instale angular CLI al final le dice que si 
 
 [Ion Fab ](https://youtu.be/HH2nxKSwCiA)
 
-[Cambiando el color a los logos del Ion Fab](https://youtu.be/_ZJ0CI-UZBc)
+[Cambiando el color a los ion Fab ](https://www.loom.com/share/63ecd8c4bb8140dcb163865a9dd829a8)
 
 **Para trabajo independiente por favor realizar el ion grid, **
 
