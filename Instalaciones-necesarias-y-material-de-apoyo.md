@@ -156,6 +156,14 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 [Ion list con Ion Sliding](https://www.youtube.com/watch?v=Bp6z6qXC1G4)
 
+## Videos sesión 9
+
+[Ion Loading](https://www.loom.com/share/85dc898cf5b5422cad54ef1b1856dea2)
+
+[Ion menu](https://www.loom.com/share/38ad2fe410b94db2a043070997f46c7e)
+
+[Ion menu II](https://www.loom.com/share/367796e81c9f43fc957f4c3c9a828d70)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
