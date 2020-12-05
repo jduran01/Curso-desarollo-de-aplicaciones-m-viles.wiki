@@ -176,6 +176,12 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 [Aplicación que consuma recursos web](https://www.loom.com/share/572b639af3fb4ce79d12c4abbf8f4166)
 
+## Videos trabajo independiente sesión 9 
+
+[Configurar entorno android en la aplicación](https://www.loom.com/share/5fb167a7e068408cb5d79b01daa360d8)
+
+[Congifuración y despliegue](https://www.loom.com/share/eba66d8f9bdc496bb5700dd83407193b)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
