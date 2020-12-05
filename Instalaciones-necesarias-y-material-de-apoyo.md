@@ -44,6 +44,8 @@ XCode - Sólo para usuarios de OSX
 
 [Json listas](https://jsonplaceholder.typicode.com/users)
 
+[Slides estilos ](https://gist.github.com/jduran01/1697390fd6afd34e1c06d87757f8406b)
+
 
 ## Extensiones de VS Code
 
