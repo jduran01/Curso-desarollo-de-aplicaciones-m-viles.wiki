@@ -174,6 +174,8 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 [Tabs de nuestra aplicación ](https://www.loom.com/share/df8e2824d0c3417285c645ac37fdb5c0)
 
+[Aplicación que consuma recursos web](https://www.loom.com/share/572b639af3fb4ce79d12c4abbf8f4166)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
