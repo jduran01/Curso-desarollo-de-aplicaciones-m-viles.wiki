@@ -172,6 +172,8 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 [Ion Slides ](https://www.loom.com/share/fd204cf9f5ae4401af2d339acf71a422)
 
+[Tabs de nuestra aplicación ](https://www.loom.com/share/df8e2824d0c3417285c645ac37fdb5c0)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
