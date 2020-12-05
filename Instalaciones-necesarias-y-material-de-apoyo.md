@@ -46,6 +46,8 @@ XCode - Sólo para usuarios de OSX
 
 [Slides estilos ](https://gist.github.com/jduran01/1697390fd6afd34e1c06d87757f8406b)
 
+[Info slides ](https://gist.github.com/jduran01/858bddd70473492cfcbf8d5054f47ed8)
+
 
 ## Extensiones de VS Code
 
