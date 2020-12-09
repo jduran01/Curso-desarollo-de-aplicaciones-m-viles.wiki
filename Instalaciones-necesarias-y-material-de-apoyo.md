@@ -194,6 +194,8 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 [Despliegue aplicación en medio físico ](https://www.loom.com/share/7a9a3117836842bca71c71058c9e1357)
 
+[Modelo para manejar la información ](https://www.loom.com/share/99ea215afd51416ab4354ea2b7d01652)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
