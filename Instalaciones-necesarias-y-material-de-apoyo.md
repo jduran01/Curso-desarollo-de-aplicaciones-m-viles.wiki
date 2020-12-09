@@ -48,6 +48,8 @@ XCode - Sólo para usuarios de OSX
 
 [Info slides ](https://gist.github.com/jduran01/858bddd70473492cfcbf8d5054f47ed8)
 
+[Plugin Barcode Scanner ](https://ionicframework.com/docs/native/barcode-scanner)
+
 
 ## Extensiones de VS Code
 
