@@ -170,7 +170,7 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 [Ion menu II](https://www.loom.com/share/367796e81c9f43fc957f4c3c9a828d70)
 
-## Videos sesión 9 
+## Videos sesión 10
 
 [Ion Slides ](https://www.loom.com/share/fd204cf9f5ae4401af2d339acf71a422)
 
@@ -178,19 +178,21 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 [Aplicación que consuma recursos web](https://www.loom.com/share/572b639af3fb4ce79d12c4abbf8f4166)
 
-## Videos trabajo independiente sesión 9 
+## Videos trabajo independiente sesión 10
 
 [Configurar entorno android en la aplicación](https://www.loom.com/share/5fb167a7e068408cb5d79b01daa360d8)
 
 [Congifuración y despliegue](https://www.loom.com/share/eba66d8f9bdc496bb5700dd83407193b)
 
-## Videos sesión 10 
+## Videos sesión 11
 
 [Adecuación de la aplicación de código QR](https://www.loom.com/share/1bf2b5be181040d7b0b83c14406641e3)
 
 [Instalación del plugin Barcode Scanner ](https://www.loom.com/share/ad1f1bf7974a4e018ceb2dc119797bbb?sharedAppSource=personal_library)
 
 [Barcode Scanner](https://www.loom.com/share/c91861241d684c5c811dc8ced833e548)
+
+[Despliegue aplicación en medio físico ](https://www.loom.com/share/7a9a3117836842bca71c71058c9e1357)
 
 ## Lista de asistencia 
 
