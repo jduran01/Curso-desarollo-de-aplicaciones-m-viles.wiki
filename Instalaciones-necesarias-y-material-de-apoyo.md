@@ -182,6 +182,10 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 [Congifuración y despliegue](https://www.loom.com/share/eba66d8f9bdc496bb5700dd83407193b)
 
+## Videos sesión 10 
+
+[Adecuación de la aplicación de código QR](https://www.loom.com/share/1bf2b5be181040d7b0b83c14406641e3)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
