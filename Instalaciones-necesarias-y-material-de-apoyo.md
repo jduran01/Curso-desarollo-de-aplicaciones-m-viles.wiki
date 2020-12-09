@@ -188,6 +188,10 @@ A continuación están algunos de los videos que trabajaremos de manera independ
 
 [Adecuación de la aplicación de código QR](https://www.loom.com/share/1bf2b5be181040d7b0b83c14406641e3)
 
+[Instalación del plugin Barcode Scanner ](https://www.loom.com/share/ad1f1bf7974a4e018ceb2dc119797bbb?sharedAppSource=personal_library)
+
+[Barcode Scanner](https://www.loom.com/share/c91861241d684c5c811dc8ced833e548)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
