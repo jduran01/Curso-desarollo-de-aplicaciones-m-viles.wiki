@@ -50,6 +50,8 @@ XCode - Sólo para usuarios de OSX
 
 [Plugin Barcode Scanner ](https://ionicframework.com/docs/native/barcode-scanner)
 
+[Generador de código ](https://www.codigos-qr.com/generador-de-codigos-qr/)
+
 
 ## Extensiones de VS Code
 
