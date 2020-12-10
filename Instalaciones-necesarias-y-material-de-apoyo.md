@@ -206,6 +206,8 @@ Video sesión 12
 
 [Mostrar registros en el historial ](https://www.loom.com/share/bb3d347eb3174aa88322a7d5d5d194c4)
 
+[Guardar registros en el storage.](https://www.loom.com/share/7ce7072d4c49478ab642139923787701)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
