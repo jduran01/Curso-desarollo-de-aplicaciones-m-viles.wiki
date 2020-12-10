@@ -204,6 +204,8 @@ Video sesión 12
 
 [Servicio para almacenar los escaneos ](https://www.loom.com/share/8d1010cc338e4a4b8b470e761ce305f5)
 
+[Mostrar registros en el historial ](https://www.loom.com/share/bb3d347eb3174aa88322a7d5d5d194c4)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
