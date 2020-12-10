@@ -208,6 +208,8 @@ Video sesión 12
 
 [Guardar registros en el storage.](https://www.loom.com/share/7ce7072d4c49478ab642139923787701)
 
+[Leer la URL del Código QR dentro de la aplicación ](https://www.loom.com/share/93c6380c2770403985f4292aebdff48b)
+
 ## Lista de asistencia 
 
 [Asistencia](https://forms.office.com/Pages/ResponsePage.aspx?id=MRalrP4ADUmRqxY--HJg7qKyQM94ePFPvHkTErr20HNUM1BIVEFNWUlVSkhIRlo2M1VPMTJGMlNCRy4u)
