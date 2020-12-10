@@ -52,6 +52,8 @@ XCode - Sólo para usuarios de OSX
 
 [Generador de código ](https://www.codigos-qr.com/generador-de-codigos-qr/)
 
+[Data Storage](https://ionicframework.com/docs/angular/storage)
+
 
 ## Extensiones de VS Code
 
