@@ -54,6 +54,10 @@ XCode - Sólo para usuarios de OSX
 
 [Data Storage](https://ionicframework.com/docs/angular/storage)
 
+[Plugin file](https://ionicframework.com/docs/native/file)
+
+[Plugin Email ](https://ionicframework.com/docs/native/email-composer)
+
 
 ## Extensiones de VS Code
 
@@ -209,6 +213,12 @@ Video sesión 12
 [Guardar registros en el storage.](https://www.loom.com/share/7ce7072d4c49478ab642139923787701)
 
 [Leer la URL del Código QR dentro de la aplicación ](https://www.loom.com/share/93c6380c2770403985f4292aebdff48b)
+
+Videos sesión 13: 
+
+[Preparar la información para enviar correo ](https://www.loom.com/share/0247ede32d184274a3e17d689c71cb11)
+
+
 
 ## Lista de asistencia 
 
