@@ -218,6 +218,8 @@ Videos sesión 13:
 
 [Preparar la información para enviar correo ](https://www.loom.com/share/0247ede32d184274a3e17d689c71cb11)
 
+[Crear archivo físico](https://www.loom.com/share/68bc9b6f6e8046ee8284c055806b21d6)
+
 
 
 ## Lista de asistencia 
